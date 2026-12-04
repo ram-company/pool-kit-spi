@@ -3,13 +3,14 @@
 import Foundation
 import PackageDescription
 
-/// PoolKit builds from source when its sources sit beside this folder (`../ios`), else from its release.
+/// PoolKit builds from its sources when they stand beside this package (`../ios`), else from its releases, this
+/// version up to the next minor one.
 let fromSource = FileManager.default.fileExists(atPath: Context.packageDirectory + "/../ios/Engine/SearchEngineKit/Sources")
-let poolKitVersion: Version = "0.4.0"
+let poolKitVersion: Version = "0.4.1"
 
 let poolKit: Package.Dependency = fromSource
     ? .package(path: "../ios")
-    : .package(url: "https://github.com/ram-company/pool-kit", exact: poolKitVersion)
+    : .package(url: "https://github.com/ram-company/pool-kit", .upToNextMinor(from: poolKitVersion))
 
 func kit(_ product: String) -> Target.Dependency {
     .product(name: product, package: fromSource ? "ios" : "pool-kit")

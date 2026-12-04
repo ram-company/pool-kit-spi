@@ -11,7 +11,7 @@ The parts of [PoolKit](https://github.com/ram-company/pool-kit) that use interfa
 .package(url: "https://github.com/ram-company/pool-kit-spi", branch: "main")
 ```
 
-You need macOS 15 on Apple silicon and Swift 6.2. The package brings [PoolKit](https://github.com/ram-company/pool-kit) 0.4.0 with it.
+You need macOS 15 on Apple silicon and Swift 6.2. The package brings [PoolKit](https://github.com/ram-company/pool-kit) with it, 0.4.1 or a later 0.4 release.
 
 ## What's inside
 
