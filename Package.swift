@@ -6,7 +6,7 @@ import PackageDescription
 /// PoolKit builds from its sources when they stand beside this package (`../ios`), else from its releases, this
 /// version up to the next minor one.
 let fromSource = FileManager.default.fileExists(atPath: Context.packageDirectory + "/../ios/Engine/SearchEngineKit/Sources")
-let poolKitVersion: Version = "0.5.0"
+let poolKitVersion: Version = "0.5.1"
 
 let poolKit: Package.Dependency = fromSource
     ? .package(path: "../ios")
