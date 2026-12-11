@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ram-company/pool-kit",
       "state" : {
-        "revision" : "3221b7d71364b6e974a3787d08c81937a2059382",
-        "version" : "0.5.2"
+        "revision" : "b66a433b07c0a2487a1cf1c581c130c6d25e9ce8",
+        "version" : "0.5.4"
       }
     },
     {
