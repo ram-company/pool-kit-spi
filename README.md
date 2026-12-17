@@ -10,10 +10,10 @@ The parts of [PoolKit](https://github.com/ram-company/pool-kit) that use interfa
 ## Install
 
 ```swift
-.package(url: "https://github.com/ram-company/pool-kit-spi", .upToNextMinor(from: "0.6.5"))
+.package(url: "https://github.com/ram-company/pool-kit-spi", .upToNextMinor(from: "0.7.0"))
 ```
 
-You need macOS 15 on Apple silicon and Swift 6.2. The package brings [PoolKit](https://github.com/ram-company/pool-kit) with it, 0.6.0 or a later 0.6 release.
+You need macOS 15 on Apple silicon and Swift 6.2. The package brings [PoolKit](https://github.com/ram-company/pool-kit) with it, 0.7.0 or a later 0.7 release.
 
 ## What's inside
 

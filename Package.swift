@@ -3,7 +3,7 @@
 import PackageDescription
 
 /// PoolKit from its releases, this version up to the next minor one.
-let poolKitVersion: Version = "0.6.0"
+let poolKitVersion: Version = "0.7.0"
 
 func kit(_ product: String) -> Target.Dependency {
     .product(name: product, package: "pool-kit")
