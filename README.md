@@ -4,6 +4,8 @@ The parts of [PoolKit](https://github.com/ram-company/pool-kit) that use interfa
 
 > [!CAUTION]
 > Not for production use. These interfaces are undocumented: a macOS update may change or remove any of them, and the code then reports the feature as not available so the host falls back to public API. Apple rejects apps that use undocumented interfaces, so never link this package into an app you submit to the App Store. PoolKit never depends on it and is fit for production on its own.
+>
+> PoolKit itself sets one undocumented Core ML compile option, on the M6 and A20 Pro only, which may make a model's first load faster; nobody has measured it yet. App Store review may ask about an undocumented option. It is on by default, and `config.fasterNeuralEngineCompile = false` turns it off.
 
 ## Install
 

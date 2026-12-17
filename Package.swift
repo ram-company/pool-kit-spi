@@ -1,19 +1,12 @@
 // swift-tools-version: 6.2
 
-import Foundation
 import PackageDescription
 
-/// PoolKit builds from its sources when they stand beside this package (`../ios`), else from its releases, this
-/// version up to the next minor one.
-let fromSource = FileManager.default.fileExists(atPath: Context.packageDirectory + "/../ios/Engine/SearchEngineKit/Sources")
+/// PoolKit from its releases, this version up to the next minor one.
 let poolKitVersion: Version = "0.6.0"
 
-let poolKit: Package.Dependency = fromSource
-    ? .package(path: "../ios")
-    : .package(url: "https://github.com/ram-company/pool-kit", .upToNextMinor(from: poolKitVersion))
-
 func kit(_ product: String) -> Target.Dependency {
-    .product(name: product, package: fromSource ? "ios" : "pool-kit")
+    .product(name: product, package: "pool-kit")
 }
 
 /// The settings PoolKit's and the pool tool's targets use.
@@ -40,8 +33,8 @@ let package = Package(
         .library(name: "PoolProcessSPI", targets: ["PoolProcessSPI"]),
     ],
     dependencies: [
-        poolKit,
-        // `#Obfuscate` for private API names, at the revision the Pool app pins (no tagged releases).
+        .package(url: "https://github.com/ram-company/pool-kit", .upToNextMinor(from: poolKitVersion)),
+        // `#Obfuscate` for private API names, at a pinned revision (it has no tagged releases).
         .package(url: "https://github.com/Aeastr/SwiftMacros", revision: "a603ec87d17cf6dd7d9d0c1a4289784ca6cae63e"),
     ],
     targets: [

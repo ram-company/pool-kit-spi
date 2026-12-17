@@ -28,7 +28,7 @@ struct PhotoLibraryCopies: Sendable {
     /// read. Asks PhotoKit where the library is, so call it only with Photos access.
     ///
     /// `POOL_LIBRARY_COPIES=off` reads every photo through PhotoKit; `large` or `small` reads only
-    /// that copy and nothing else, which is how `.docs/pool-cli.md` compares them.
+    /// that copy and nothing else, to compare them.
     static func located(environment: [String: String] = ProcessInfo.processInfo.environment) -> Self? {
         let choice = environment["POOL_LIBRARY_COPIES"]
         return choice == "off" ? nil : Self(library: PhotoLibraryPackage.located, only: choice.flatMap(Kind.init(rawValue:)))
